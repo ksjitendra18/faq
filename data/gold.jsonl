@@ -1,0 +1,60 @@
+{"query": "my card keeps getting rejected when i try to pay", "relevant": ["pay-declined"]}
+{"query": "E-4021", "relevant": ["pay-declined"]}
+{"query": "bank wont let the charge go through", "relevant": ["pay-declined"]}
+{"query": "money still hasnt shown up in my account", "relevant": ["refund-time"]}
+{"query": "how many days until i am reimbursed", "relevant": ["refund-time"]}
+{"query": "i want to stop paying you every month", "relevant": ["cancel-sub"]}
+{"query": "kill my recurring charge", "relevant": ["cancel-sub"]}
+{"query": "cant remember my login credentials", "relevant": ["reset-password"]}
+{"query": "the reset link never showed up in my inbox", "relevant": ["reset-password"]}
+{"query": "make my login more secure with a code", "relevant": ["enable-2fa"]}
+{"query": "authenticator app setup", "relevant": ["enable-2fa"]}
+{"query": "new phone and i cant get past the code screen", "relevant": ["lost-2fa-device", "enable-2fa"]}
+{"query": "where do i use recovery codes", "relevant": ["lost-2fa-device"]}
+{"query": "wipe everything about me from your system", "relevant": ["delete-account"]}
+{"query": "i changed my mind about closing my account", "relevant": ["delete-account"]}
+{"query": "download an archive of my stuff", "relevant": ["export-data"]}
+{"query": "csv dump of my content", "relevant": ["export-data"]}
+{"query": "use a different address for my login", "relevant": ["change-email"]}
+{"query": "where are my developer credentials", "relevant": ["api-key"]}
+{"query": "i lost my token can i see it again", "relevant": ["api-key"]}
+{"query": "getting throttled by the api", "relevant": ["rate-limit"]}
+{"query": "how many calls per minute am i allowed", "relevant": ["rate-limit"]}
+{"query": "retry-after header meaning", "relevant": ["rate-limit"]}
+{"query": "push events to my own server", "relevant": ["webhook-setup"]}
+{"query": "how do i verify the signature on incoming events", "relevant": ["webhook-setup"]}
+{"query": "my endpoint stopped getting called", "relevant": ["webhook-not-firing"]}
+{"query": "events silently disappeared", "relevant": ["webhook-not-firing"]}
+{"query": "move to a more expensive tier", "relevant": ["upgrade-plan"]}
+{"query": "will i be charged twice if i switch plans midmonth", "relevant": ["upgrade-plan"]}
+{"query": "need a pdf for my expense report", "relevant": ["invoice-copy"]}
+{"query": "add vat number to my bill", "relevant": ["invoice-copy"]}
+{"query": "let my coworker in", "relevant": ["team-invite"]}
+{"query": "what is a viewer allowed to change", "relevant": ["roles-permissions"]}
+{"query": "who can transfer ownership", "relevant": ["roles-permissions"]}
+{"query": "log in with okta", "relevant": ["sso-setup"]}
+{"query": "saml support", "relevant": ["sso-setup"]}
+{"query": "which country are my records kept in", "relevant": ["data-location"]}
+{"query": "can i move my workspace to europe", "relevant": ["data-location"]}
+{"query": "do you sign a data processing agreement", "relevant": ["gdpr"]}
+{"query": "list of subprocessors", "relevant": ["gdpr"]}
+{"query": "app for my iphone", "relevant": ["mobile-app"]}
+{"query": "read things on a plane with no wifi", "relevant": ["offline-mode"]}
+{"query": "what happens if two people edit while offline", "relevant": ["offline-mode"]}
+{"query": "my 500mb attachment wont go through", "relevant": ["file-size-limit"]}
+{"query": "multipart upload", "relevant": ["file-size-limit"]}
+{"query": "does this run in safari", "relevant": ["supported-browsers"]}
+{"query": "sign in keeps looping in my browser", "relevant": ["supported-browsers"]}
+{"query": "is everything broken right now or just me", "relevant": ["status-page"]}
+{"query": "subscribe to incident alerts", "relevant": ["status-page"]}
+{"query": "i need to talk to a real person", "relevant": ["contact-support"]}
+{"query": "how fast do you reply to tickets", "relevant": ["contact-support"]}
+{"query": "can i try before i buy", "relevant": ["free-trial"]}
+{"query": "do you need my credit card upfront", "relevant": ["free-trial"]}
+{"query": "cheaper rate for a charity", "relevant": ["student-discount"]}
+{"query": "im a teacher is there a deal", "relevant": ["student-discount"]}
+{"query": "queries are taking ages to come back", "relevant": ["slow-search"]}
+{"query": "wildcard query performance", "relevant": ["slow-search"]}
+{"query": "i deleted something by mistake", "relevant": ["restore-deleted"]}
+{"query": "how long does trash keep things", "relevant": ["restore-deleted"]}
+{"query": "is my stuff still in backups after purge", "relevant": ["restore-deleted"]}

@@ -1,0 +1,48 @@
+# Acronym and synonym expansion, applied to indexed text and queries alike.
+#
+# Expansion is ADDITIVE: the original term survives, the values are appended.
+# So a query for "2fa" matches entries containing either "2fa" or "two factor
+# authentication", without losing the exact-match signal on "2fa" itself.
+#
+# Keys may be single tokens or multi-word phrases. Matching is case-insensitive.
+# This file is the highest-leverage quality knob in the whole system -- grow it
+# from real query logs, and re-run the eval after each change.
+
+# --- acronyms ---
+2fa: [two factor authentication, multi factor authentication]
+mfa: [two factor authentication, multi factor authentication]
+sso: [single sign on]
+saml: [single sign on, sso]
+api: [application programming interface]
+dpa: [data processing agreement]
+gdpr: [data protection privacy]
+vat: [tax]
+sla: [service level agreement]
+
+# --- billing vocabulary users actually type ---
+refund: [money back, reimbursement]
+invoice: [bill, receipt]
+receipt: [invoice, bill]
+subscription: [plan, recurring billing, membership]
+declined: [rejected, failed, refused]
+charge: [payment, billing]
+discount: [deal, rate, pricing, cheaper]
+nonprofit: [charity, non profit]
+
+# --- account vocabulary ---
+password: [passphrase, credentials, login]
+login: [sign in, log in, credentials]
+delete: [remove, erase, wipe, close]
+export: [download, dump, archive, copy]
+teammate: [colleague, coworker, team member, user]
+
+# --- developer vocabulary ---
+webhook: [event notification, callback, endpoint]
+throttle: [rate limit, 429]
+429: [rate limit, throttled, too many requests]
+token: [api key, credential]
+
+# --- multi-word phrases ---
+cannot log in: [sign in problem, login failure]
+money back: [refund]
+status page: [outage, incident, downtime]

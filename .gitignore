@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Built indexes and downloaded models. Rebuildable from the corpus.
+data/index/
+data/models/
+*.db
